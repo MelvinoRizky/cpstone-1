@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+scikit-learn
+tensorflow
+pandas
+openpyxl
+joblib
+requests
+matplotlib
+numpy
